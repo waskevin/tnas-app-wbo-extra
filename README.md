@@ -10,3 +10,5 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - Security: non-root upstream image; no host network, privileged mode, Docker Socket or sensitive host mounts.
 - Real NAS evidence: `publish/extra100-wbo-runtime-20261203.json`
 - Submission status: offline_only_not_submitted
+- App IDs: `wbo-extra-tnas`, `wbo-extra-tnas-arm64`
+- Package version: `1.0.1`
